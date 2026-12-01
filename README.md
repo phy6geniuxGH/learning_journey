@@ -200,3 +200,4 @@
 - Energy Conservation Constraint ML Models
 - Optics as Code
 - Plato's Key on LLM embedding
+- Fourier Spaces
