@@ -201,3 +201,4 @@
 - Optics as Code
 - Plato's Key on LLM embedding
 - Fourier Spaces
+- Generative UI
