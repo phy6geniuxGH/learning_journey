@@ -203,3 +203,4 @@
 - Fourier Spaces
 - Generative UI
 - Prompt Engineering
+- Prompting Techniques
