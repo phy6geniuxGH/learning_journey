@@ -206,3 +206,4 @@
 - Prompting Techniques
 - LLM evaluation techniques
 - Reinforcement Learning
+- Joint Embedding Predictive Architecture
