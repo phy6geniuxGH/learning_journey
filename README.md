@@ -207,4 +207,5 @@
 - LLM evaluation techniques
 - Reinforcement Learning
 - Joint Embedding Predictive Architecture
-- Reinforcement Learning with Human in the Loop
+- Reinforcement Learning from Human Feedback
+- Reinforcement Learning for Calibrated Decisions
