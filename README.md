@@ -210,3 +210,4 @@
 - Joint Embedding Predictive Architecture
 - Reinforcement Learning from Human Feedback
 - Reinforcement Learning for Calibrated Decisions
+- Voice Analytics
