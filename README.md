@@ -80,7 +80,8 @@
 - OpenAI Academy
 - Claude Academy
 - Google Skills
-- Algebgraic Topology for Machine Learning
+- Algebraic Topology for Machine Learning
+- AI Coding Crash Course
 
 # Others
 - AI-instructed Lessons
