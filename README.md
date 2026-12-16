@@ -213,3 +213,5 @@
 - Voice Analytics
 - Voicebots
 - Voice Signal Processing
+- Text-To-Speech
+- Speech-To-Text
