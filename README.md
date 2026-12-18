@@ -216,3 +216,4 @@
 - Text-To-Speech
 - Speech-To-Text
 - AI-driven Computer Use
+- AI-driven Blender Modeling
