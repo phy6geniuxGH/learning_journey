@@ -218,3 +218,4 @@
 - AI-driven Computer Use
 - AI-driven Blender Modeling
 - AI-driven video editing
+- AI Skills
