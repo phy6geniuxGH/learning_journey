@@ -219,3 +219,4 @@
 - AI-driven Blender Modeling
 - AI-driven video editing
 - AI Skills
+- AI Harness
