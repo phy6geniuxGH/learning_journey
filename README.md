@@ -220,7 +220,7 @@
 - AI-driven video editing
 - AI Skills
 - AI Harness
-- AI-drive music production
+- AI-driven music production
 - Optical Neural Network
 
 Projects
@@ -228,3 +228,4 @@ Projects
 - mag-usapp
 - fluidEM
 - bumpyng game
+- aosb_2
