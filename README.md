@@ -229,3 +229,4 @@ Projects
 - fluidEM
 - bumpyng game
 - aosb_2
+- thyAIself
